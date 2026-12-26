@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Gravity Music</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_greeting_night">Late night drift</string>
+    <string name="home_hero_badge">ON-DEVICE DISCOVERY</string>
+    <string name="home_hero_title">Feel the gravity of sound</string>
+    <string name="home_hero_subtitle">Calm dark listening with live synced lyrics, adaptive album visuals, and zero tracking.</string>
+    <string name="home_play_featured">Play Mix</string>
+    <string name="home_mood_mixes">Explore by mood</string>
+    <string name="home_made_for_you">Picked for you</string>
+    <string name="home_recently_played">Recently played</string>
+    <string name="home_taste_orbit">Your Gravity</string>
+    <string name="home_offline_tip">Showing saved tracks. Connect to stream previews and live lyrics.</string>
+    <string name="home_retry">Retry</string>
+    <string name="home_loading">Tuning your orbit…</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Song, artist, movie soundtrack, or lyrics…</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_trending">Try searching</string>
+    <string name="search_empty_title">Find any song or soundtrack</string>
+    <string name="search_empty_subtitle">Search by artist, movie score, or even a line of lyrics — finds full tracks first and global catalog matches with live synced lyrics.</string>
+    <string name="search_no_results">No tracks found for that search</string>
+    <string name="search_results_count">%1$d tracks</string>
+    <string name="search_import_local">Import audio files</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_liked_songs">Liked Songs</string>
+    <string name="library_imported_audio">Device Audio</string>
+    <string name="library_playlists">Playlists</string>
+    <string name="library_new_playlist">New Playlist</string>
+    <string name="library_import_device">Import Audio</string>
+    <string name="library_tracks_count">%1$d songs</string>
+    <string name="library_empty_title">Your library is quiet</string>
+    <string name="library_empty_subtitle">Like songs while exploring, build playlists, or import local music files with zero trackers.</string>
+    <string name="library_create_playlist_title">Create Playlist</string>
+    <string name="library_playlist_name_hint">Playlist name</string>
+    <string name="library_playlist_desc_hint">Mood or note (optional)</string>
+    <string name="library_cancel">Cancel</string>
+    <string name="library_create">Create</string>
+    <string name="library_delete">Delete</string>
+    <string name="library_play_all">Play all</string>
+    <string name="library_shuffle_all">Shuffle</string>
+    <string name="library_privacy_badge">100% local &amp; private · No account needed</string>
+
+    <!-- Now Playing -->
+    <string name="player_now_playing">NOW PLAYING</string>
+    <string name="player_mode_artwork">Artwork</string>
+    <string name="player_mode_lyrics">Lyrics</string>
+    <string name="player_mode_orbit">Orbit</string>
+    <string name="player_queue">Queue</string>
+    <string name="player_sleep_timer">Sleep</string>
+    <string name="player_add_to_playlist">Add to playlist</string>
+    <string name="player_lyrics_loading">Syncing lyrics…</string>
+    <string name="player_lyrics_unavailable">No synced lyrics found for this track yet.</string>
+    <string name="player_lyrics_tap_hint">Tap any line to jump there</string>
+    <string name="player_preview_badge">FULL TRACK</string>
+    <string name="player_local_badge">LOCAL AUDIO</string>
+    <string name="player_sonic_lab">Sonic Lab</string>
+    <string name="library_lyric_moments">Lyric Moments</string>
+    <string name="player_buffering">Buffering…</string>
+    <string name="player_up_next">Up Next</string>
+    <string name="player_remove_from_queue">Remove</string>
+    <string name="player_timer_off">Off</string>
+    <string name="player_timer_set">Sleep timer set for %1$d min</string>
+    <string name="player_back">Close player</string>
+    <string name="player_like">Toggle favorite</string>
+    <string name="player_shuffle">Toggle shuffle</string>
+    <string name="player_repeat">Toggle repeat</string>
+    <string name="player_previous">Previous track</string>
+    <string name="player_next">Next track</string>
+    <string name="player_play_pause">Play or pause</string>
+    <string name="player_added_to_playlist">Added to %1$s</string>
+    <string name="player_error">Unable to play this track. Try another or import local audio.</string>
+    <string name="local_import_success">Imported %1$d audio file(s)</string>
+    <string name="local_import_none">No readable audio files selected</string>
+</resources>

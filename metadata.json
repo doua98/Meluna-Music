@@ -1,0 +1,6 @@
+{
+  "name": "Gravity Music",
+  "description": "A calm dark-mode music player with glassmorphic UI, album-driven ambient visuals, live synced lyrics, local audio import, and on-device discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
